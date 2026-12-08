@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-07",
-  "quoteDate": "2026-12-07",
-  "updatedAt": "2026-12-07T14:13:51.795Z",
+  "date": "2026-12-08",
+  "quoteDate": "2026-12-08",
+  "updatedAt": "2026-12-08T14:55:05.918Z",
   "status": "partial",
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "close": 3600.62,
-      "pct": -0.5,
-      "amount": 7332.21
+      "close": 3639.59,
+      "pct": 1.08,
+      "amount": 7431.42
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "close": 10599.24,
-      "pct": -0.95,
-      "amount": 8410.99
+      "close": 10768.18,
+      "pct": 1.59,
+      "amount": 8145.99
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "close": 2301.07,
-      "pct": -2.25,
-      "amount": 3868.72
+      "close": 2335.84,
+      "pct": 1.51,
+      "amount": 3656.34
     },
     {
       "code": "000688",
       "name": "科创50",
-      "close": 1328.37,
-      "pct": -2.4,
-      "amount": 1021.08
+      "close": 1366.16,
+      "pct": 2.84,
+      "amount": 1017.87
     },
     {
       "code": "000300",
       "name": "沪深300",
-      "close": 3994.11,
-      "pct": -0.29,
-      "amount": 4269.95
+      "close": 4013.84,
+      "pct": 0.49,
+      "amount": 3973.49
     }
   ],
-  "turnover": 15743.2,
+  "turnover": 15577.41,
   "breadth": {
-    "up": 1560,
-    "down": 3593,
-    "limitUp": 51,
-    "limitUpAll": 51,
-    "limitDown": 42,
-    "limitDownAll": 42,
-    "broken": 23,
-    "brokenRate": 31.08,
+    "up": 4950,
+    "down": 312,
+    "limitUp": 108,
+    "limitUpAll": 108,
+    "limitDown": 4,
+    "limitDownAll": 4,
+    "broken": 25,
+    "brokenRate": 18.8,
     "newHigh": null,
     "newLow": null,
     "newHighRows": []
@@ -59,64 +59,82 @@
     "maxBoard": 4,
     "rows": [
       {
-        "code": "000536",
-        "name": "华映科技",
-        "board": 4,
-        "theme": "光学光电"
-      },
-      {
-        "code": "603232",
-        "name": "格尔软件",
-        "board": 4,
-        "theme": "软件开发"
-      },
-      {
-        "code": "000555",
-        "name": "神州信息",
-        "board": 3,
-        "theme": "IT服务Ⅱ"
-      },
-      {
-        "code": "001255",
-        "name": "博菲电气",
-        "board": 3,
-        "theme": "塑料"
-      },
-      {
         "code": "002268",
         "name": "电科网安",
-        "board": 3,
+        "board": 4,
         "theme": "计算机设"
       },
       {
         "code": "000521",
         "name": "长虹美菱",
-        "board": 2,
+        "board": 3,
         "theme": "白色家电"
       },
       {
         "code": "002855",
         "name": "捷荣技术",
-        "board": 2,
+        "board": 3,
         "theme": "消费电子"
       },
       {
         "code": "603038",
         "name": "华立股份",
-        "board": 2,
+        "board": 3,
         "theme": "装修建材"
       },
       {
-        "code": "603838",
-        "name": "四通股份",
+        "code": "000721",
+        "name": "西安饮食",
         "board": 2,
-        "theme": "家居用品"
+        "theme": "酒店餐饮"
       },
       {
-        "code": "603919",
-        "name": "金徽酒",
+        "code": "001306",
+        "name": "夏厦精密",
         "board": 2,
-        "theme": "白酒Ⅱ"
+        "theme": "通用设备"
+      },
+      {
+        "code": "002868",
+        "name": "绿康生化",
+        "board": 2,
+        "theme": "动物保健"
+      },
+      {
+        "code": "600280",
+        "name": "中央商场",
+        "board": 2,
+        "theme": "一般零售"
+      },
+      {
+        "code": "601579",
+        "name": "会稽山",
+        "board": 2,
+        "theme": "非白酒"
+      },
+      {
+        "code": "603040",
+        "name": "新坐标",
+        "board": 2,
+        "theme": "汽车零部"
+      },
+      {
+        "code": "603080",
+        "name": "新疆火炬",
+        "board": 2,
+        "theme": "燃气Ⅱ"
+      },
+      {
+        "code": "603112",
+        "name": "华翔股份",
+        "board": 2,
+        "theme": "家电零部"
+      },
+      {
+        "code": "603273",
+        "name": "天元智能",
+        "board": 2,
+        "theme": "工程机械"
       }
     ],
     "source": "东方财富涨停池盘后连板字段；在线快照口径，完整报告仍需严格K线逐只复核"
@@ -127,36 +145,36 @@
         "title": "行业主力 · 净流入",
         "rows": [
           {
-            "name": "食品饮料",
-            "value": 20.09
+            "name": "电子",
+            "value": 126.85
           },
           {
-            "name": "白酒Ⅲ",
-            "value": 16.18
+            "name": "半导体",
+            "value": 103.32
           },
           {
-            "name": "白酒Ⅱ",
-            "value": 16.18
+            "name": "机械设备",
+            "value": 62.87
           },
           {
-            "name": "其他电子Ⅲ",
-            "value": 9.65
+            "name": "有色金属",
+            "value": 50.54
           },
           {
-            "name": "其他电子Ⅱ",
-            "value": 9.65
+            "name": "数字芯片设计",
+            "value": 40.5
           },
           {
-            "name": "医院",
-            "value": 7.55
+            "name": "通信",
+            "value": 37.67
           },
           {
-            "name": "医疗服务",
-            "value": 5.99
+            "name": "通信设备",
+            "value": 32.91
           },
           {
-            "name": "医药生物",
-            "value": 5.91
+            "name": "通用设备",
+            "value": 26.15
           }
         ]
       },
@@ -164,36 +182,36 @@
         "title": "行业主力 · 净流出",
         "rows": [
           {
-            "name": "电子",
-            "value": -174.72
+            "name": "银行Ⅱ",
+            "value": -18.49
           },
           {
-            "name": "通信",
-            "value": -78.51
+            "name": "银行",
+            "value": -18.49
           },
           {
-            "name": "半导体",
-            "value": -77.87
+            "name": "国有大型银行Ⅲ",
+            "value": -10.33
           },
           {
-            "name": "通信设备",
-            "value": -77.26
+            "name": "白酒Ⅱ",
+            "value": -8.79
           },
           {
-            "name": "元件",
-            "value": -70.19
+            "name": "白酒Ⅲ",
+            "value": -8.79
           },
           {
-            "name": "印制电路板",
-            "value": -63.23
+            "name": "家用电器",
+            "value": -7.05
           },
           {
-            "name": "通信网络设备及器件",
-            "value": -61.97
+            "name": "股份制银行Ⅲ",
+            "value": -6.64
           },
           {
-            "name": "计算机",
-            "value": -56.33
+            "name": "食品饮料",
+            "value": -6.55
           }
         ]
       },
@@ -201,36 +219,36 @@
         "title": "个股主力 · 净流入",
         "rows": [
           {
-            "name": "五 粮 液",
-            "value": 7.05
+            "name": "拓维信息",
+            "value": 10.73
           },
           {
-            "name": "深圳华强",
-            "value": 6.47
+            "name": "N猎奇",
+            "value": 9.94
           },
           {
-            "name": "贵州茅台",
-            "value": 4.91
+            "name": "利欧股份",
+            "value": 9.34
           },
           {
-            "name": "香农芯创",
-            "value": 4.33
+            "name": "海光信息",
+            "value": 8.01
           },
           {
-            "name": "创新医疗",
-            "value": 4.08
+            "name": "中际旭创",
+            "value": 7.34
           },
           {
-            "name": "岩山科技",
-            "value": 3.54
+            "name": "天孚通信",
+            "value": 7.06
           },
           {
-            "name": "伊利股份",
-            "value": 3.41
+            "name": "瑞芯微",
+            "value": 6.99
           },
           {
-            "name": "百亚股份",
-            "value": 3.12
+            "name": "紫金矿业",
+            "value": 6.77
           }
         ]
       },
@@ -238,36 +256,36 @@
         "title": "个股主力 · 净流出",
         "rows": [
           {
-            "name": "华胜天成",
-            "value": -24.29
-          },
-          {
-            "name": "新易盛",
-            "value": -21.8
-          },
-          {
-            "name": "中际旭创",
-            "value": -21.3
-          },
-          {
-            "name": "东山精密",
-            "value": -13.3
+            "name": "神州数码",
+            "value": -5.55
           },
           {
             "name": "工业富联",
-            "value": -11.23
+            "value": -4.9
+          },
+          {
+            "name": "宁德时代",
+            "value": -4.84
           },
           {
             "name": "中国长城",
-            "value": -10.19
+            "value": -4.75
           },
           {
-            "name": "生益科技",
-            "value": -9.74
+            "name": "工商银行",
+            "value": -4.42
           },
           {
-            "name": "天孚通信",
-            "value": -8.79
+            "name": "招商银行",
+            "value": -4.2
+          },
+          {
+            "name": "深圳华强",
+            "value": -4.03
+          },
+          {
+            "name": "农业银行",
+            "value": -3.88
           }
         ]
       }
@@ -276,607 +294,511 @@
     "scope": "平台算法口径，行业与个股绝对额不可与其他平台直接相加"
   },
   "margin": {
-    "date": "2026-12-04",
-    "total": 22230.29,
-    "financing": 21927.16,
-    "lending": 303.13,
-    "change": -150.72
+    "date": "2026-12-07",
+    "total": 22182.44,
+    "financing": 21880.22,
+    "lending": 302.21,
+    "change": -47.85
   },
   "lhb": {
     "status": "complete",
-    "billboardTotal": 73,
-    "institutionTotal": 44,
-    "buyCount": 16,
-    "sellCount": 24,
-    "dayNet": -4.52,
+    "billboardTotal": 64,
+    "institutionTotal": 40,
+    "buyCount": 14,
+    "sellCount": 18,
+    "dayNet": -5.1,
     "buy": [
       {
-        "code": "000889",
-        "name": "中嘉博创",
-        "pct": -8.5995,
-        "turnover": 19.5194,
-        "instBuy": 27504.16,
-        "instSell": 9050.25,
-        "net": 18453.91,
-        "ratio": 6.42,
-        "window": "3日",
-        "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
-      },
-      {
-        "code": "002104",
-        "name": "恒宝股份",
-        "pct": 5.2786,
-        "turnover": 24.7475,
-        "instBuy": 8979.96,
-        "instSell": 0,
-        "net": 8979.96,
-        "ratio": 5.89,
-        "window": "当日",
-        "reason": "日振幅值达到15%的前5只证券"
-      },
-      {
-        "code": "003040",
-        "name": "楚天龙",
-        "pct": 6.0627,
-        "turnover": 24.7078,
-        "instBuy": 7619,
-        "instSell": 0,
-        "net": 7619,
-        "ratio": 4.69,
-        "window": "当日",
-        "reason": "日振幅值达到15%的前5只证券"
-      },
-      {
-        "code": "000786",
-        "name": "北新建材",
-        "pct": 10.0271,
-        "turnover": 3.24,
-        "instBuy": 14318.99,
-        "instSell": 6982.67,
-        "net": 7336.32,
-        "ratio": 8.49,
-        "window": "当日",
-        "reason": "日涨幅偏离值达到7%的前5只证券"
-      },
-      {
-        "code": "002086",
-        "name": "东方海洋",
-        "pct": 8.1466,
-        "turnover": 55.2705,
-        "instBuy": 6392.83,
-        "instSell": 0,
-        "net": 6392.83,
-        "ratio": 1.42,
-        "window": "当日",
-        "reason": "日换手率达到20%的前5只证券"
-      },
-      {
-        "code": "000530",
-        "name": "冰山冷热",
-        "pct": -9.9923,
-        "turnover": 28.243,
-        "instBuy": 6025.86,
-        "instSell": 0,
-        "net": 6025.86,
-        "ratio": 3,
-        "window": "当日",
-        "reason": "日跌幅偏离值达到7%的前5只证券"
-      },
-      {
-        "code": "002197",
-        "name": "证通电子",
-        "pct": 7.6087,
-        "turnover": 44.6359,
-        "instBuy": 10530.57,
-        "instSell": 5810.02,
-        "net": 4720.56,
-        "ratio": 1.96,
-        "window": "当日",
-        "reason": "日振幅值达到15%的前5只证券"
-      },
-      {
-        "code": "000716",
-        "name": "黑芝麻",
-        "pct": -10.0164,
-        "turnover": 22.4115,
-        "instBuy": 5612.5,
-        "instSell": 1108.48,
-        "net": 4504.02,
-        "ratio": 4.77,
-        "window": "当日",
-        "reason": "日跌幅偏离值达到7%的前5只证券"
-      },
-      {
-        "code": "300366",
-        "name": "创意信息",
-        "pct": -9.4203,
-        "turnover": 36.6386,
-        "instBuy": 3968.74,
-        "instSell": 0,
-        "net": 3968.74,
-        "ratio": 2.81,
-        "window": "当日",
-        "reason": "日换手率达到30%的前5只证券"
-      },
-      {
-        "code": "000521",
-        "name": "长虹美菱",
-        "pct": 9.9602,
-        "turnover": 12.9628,
-        "instBuy": 3514.46,
-        "instSell": 0,
-        "net": 3514.46,
-        "ratio": 4.5,
-        "window": "3日",
-        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-      },
-      {
-        "code": "000525",
-        "name": "红太阳",
-        "pct": -1.7176,
-        "turnover": 21.0016,
-        "instBuy": 2608.73,
-        "instSell": 0,
-        "net": 2608.73,
-        "ratio": 2.19,
-        "window": "当日",
-        "reason": "日振幅值达到15%的前5只证券"
-      },
-      {
-        "code": "603151",
-        "name": "邦基科技",
-        "pct": 9.0508,
-        "turnover": 7.392,
-        "instBuy": 2381.54,
-        "instSell": 0,
-        "net": 2381.54,
-        "ratio": 9.66,
-        "window": "当日",
-        "reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券"
-      },
-      {
-        "code": "002173",
-        "name": "创新医疗",
-        "pct": 10.0128,
-        "turnover": 20.7977,
-        "instBuy": 3691.59,
-        "instSell": 1453.34,
-        "net": 2238.25,
-        "ratio": 1.5,
-        "window": "当日",
-        "reason": "日涨幅偏离值达到7%的前5只证券"
-      },
-      {
-        "code": "002222",
-        "name": "福晶科技",
-        "pct": -9.9913,
-        "turnover": 7.6389,
-        "instBuy": 20675.76,
-        "instSell": 18896.09,
-        "net": 1779.66,
-        "ratio": 0.92,
-        "window": "当日",
-        "reason": "日跌幅偏离值达到7%的前5只证券"
-      },
-      {
-        "code": "300310",
-        "name": "宜通世纪",
-        "pct": -15.3386,
-        "turnover": 17.0368,
-        "instBuy": 5383.75,
-        "instSell": 4443.31,
-        "net": 940.45,
-        "ratio": 1.61,
-        "window": "当日",
-        "reason": "日跌幅达到15%的前5只证券"
-      },
-      {
-        "code": "301061",
-        "name": "匠心家居",
-        "pct": 19.0586,
-        "turnover": 4.4262,
-        "instBuy": 8102.08,
-        "instSell": 7322.24,
-        "net": 779.84,
-        "ratio": 1.32,
-        "window": "3日",
-        "reason": "连续三个交易日内，涨幅偏离值累计达到30%的证券"
-      },
-      {
-        "code": "600235",
-        "name": "民丰特纸",
-        "pct": 10.0971,
-        "turnover": 9.6966,
-        "instBuy": 1977.47,
-        "instSell": 1358.37,
-        "net": 619.1,
-        "ratio": 3.25,
-        "window": "当日",
-        "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券"
-      },
-      {
-        "code": "300741",
-        "name": "华宝股份",
-        "pct": 20.0123,
-        "turnover": 2.7354,
-        "instBuy": 1152.61,
-        "instSell": 738.79,
-        "net": 413.81,
-        "ratio": 1.3,
-        "window": "当日",
-        "reason": "日涨幅达到15%的前5只证券"
-      },
-      {
-        "code": "002855",
-        "name": "捷荣技术",
-        "pct": 9.9832,
-        "turnover": 2.5336,
-        "instBuy": 3025.83,
-        "instSell": 2634.29,
-        "net": 391.54,
-        "ratio": 1.46,
-        "window": "3日",
-        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-      },
-      {
-        "code": "920196",
-        "name": "南方乳业",
-        "pct": 6.2295,
-        "turnover": 30.5818,
-        "instBuy": 290.31,
-        "instSell": 0,
-        "net": 290.31,
-        "ratio": 2.42,
-        "window": "当日",
-        "reason": "当日换手率达到20%的前5只股票"
-      },
-      {
-        "code": "002579",
-        "name": "中京电子",
-        "pct": -9.989,
-        "turnover": 13.5373,
-        "instBuy": 10783.36,
-        "instSell": 10712.71,
-        "net": 70.64,
-        "ratio": 0.01,
-        "window": "3日",
-        "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
-      }
-    ],
-    "sell": [
-      {
-        "code": "688502",
-        "name": "茂莱光学",
-        "pct": -18.961,
-        "turnover": 8.3973,
-        "instBuy": 7285.01,
-        "instSell": 33907.17,
-        "net": -26622.15,
-        "ratio": -12.4,
-        "window": "当日",
-        "reason": "有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只证券"
-      },
-      {
-        "code": "000062",
-        "name": "深圳华强",
-        "pct": 10.0112,
-        "turnover": 14.6168,
-        "instBuy": 41234.25,
-        "instSell": 58948.06,
-        "net": -17713.81,
-        "ratio": -1.53,
-        "window": "3日",
-        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-      },
-      {
-        "code": "000062",
-        "name": "深圳华强",
-        "pct": 10.0112,
-        "turnover": 14.6168,
-        "instBuy": 5814.66,
-        "instSell": 19673.25,
-        "net": -13858.58,
-        "ratio": -3.18,
-        "window": "当日",
-        "reason": "日涨幅偏离值达到7%的前5只证券"
-      },
-      {
-        "code": "002226",
-        "name": "江南化工",
-        "pct": -10.0536,
-        "turnover": 7.3526,
-        "instBuy": 0,
-        "instSell": 11177.57,
-        "net": -11177.57,
-        "ratio": -8.44,
-        "window": "当日",
-        "reason": "日跌幅偏离值达到7%的前5只证券"
-      },
-      {
-        "code": "688027",
-        "name": "国盾量子",
-        "pct": -17.0608,
-        "turnover": 8.5829,
-        "instBuy": 3130.39,
-        "instSell": 14241.95,
-        "net": -11111.56,
-        "ratio": -4.2,
-        "window": "当日",
-        "reason": "有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只证券"
-      },
-      {
-        "code": "002268",
-        "name": "电科网安",
-        "pct": 9.9941,
-        "turnover": 19.2676,
-        "instBuy": 0,
-        "instSell": 6045.26,
-        "net": -6045.26,
-        "ratio": -2.02,
-        "window": "当日",
-        "reason": "日涨幅偏离值达到7%的前5只证券"
-      },
-      {
-        "code": "688059",
-        "name": "华锐精密",
-        "pct": -20,
-        "turnover": 6.9069,
-        "instBuy": 0,
-        "instSell": 5203.37,
-        "net": -5203.37,
-        "ratio": -7.65,
-        "window": "当日",
-        "reason": "有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只证券"
-      },
-      {
-        "code": "000995",
-        "name": "皇台酒业",
-        "pct": 7.438,
-        "turnover": 33.2083,
-        "instBuy": 1429.47,
-        "instSell": 6220.48,
-        "net": -4791.01,
-        "ratio": -4.65,
-        "window": "当日",
-        "reason": "日换手率达到20%的前5只证券"
-      },
-      {
-        "code": "301209",
-        "name": "联合化学",
-        "pct": -19.2991,
-        "turnover": 13.0132,
-        "instBuy": 5575.01,
-        "instSell": 9324.59,
-        "net": -3749.57,
-        "ratio": -4.14,
-        "window": "当日",
-        "reason": "日跌幅达到15%的前5只证券"
-      },
-      {
-        "code": "603919",
-        "name": "金徽酒",
+        "code": "603009",
+        "name": "北特科技",
         "pct": 10,
-        "turnover": 6.9,
-        "instBuy": 0,
-        "instSell": 3670.99,
-        "net": -3670.99,
-        "ratio": -3.69,
+        "turnover": 4.7981,
+        "instBuy": 37882.3,
+        "instSell": 22491.17,
+        "net": 15391.12,
+        "ratio": 3.75,
         "window": "3日",
         "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券"
       },
       {
-        "code": "603358",
-        "name": "华达科技",
-        "pct": -10.023,
-        "turnover": 6.8921,
-        "instBuy": 0,
-        "instSell": 3133.76,
-        "net": -3133.76,
-        "ratio": -6.19,
-        "window": "当日",
-        "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券"
-      },
-      {
         "code": "002579",
         "name": "中京电子",
-        "pct": -9.989,
-        "turnover": 13.5373,
-        "instBuy": 0,
-        "instSell": 2532.23,
-        "net": -2532.23,
-        "ratio": -1.96,
-        "window": "当日",
-        "reason": "日跌幅偏离值达到7%的前5只证券"
-      },
-      {
-        "code": "002642",
-        "name": "荣联科技",
-        "pct": -2.3239,
-        "turnover": 34.7375,
-        "instBuy": 3983.2,
-        "instSell": 6219.98,
-        "net": -2236.78,
-        "ratio": -0.75,
+        "pct": -1.4715,
+        "turnover": 31.34,
+        "instBuy": 11278.4,
+        "instSell": 0,
+        "net": 11278.4,
+        "ratio": 3.89,
         "window": "当日",
         "reason": "日换手率达到20%的前5只证券"
       },
       {
-        "code": "003029",
-        "name": "吉大正元",
-        "pct": 0.0457,
-        "turnover": 29.0367,
-        "instBuy": 3242.83,
-        "instSell": 5401.12,
-        "net": -2158.29,
-        "ratio": -2,
-        "window": "当日",
-        "reason": "日振幅值达到15%的前5只证券"
-      },
-      {
-        "code": "600059",
-        "name": "古越龙山",
-        "pct": 10.0637,
-        "turnover": 8.9726,
-        "instBuy": 0,
-        "instSell": 1926.56,
-        "net": -1926.56,
-        "ratio": -2.81,
-        "window": "当日",
-        "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券"
-      },
-      {
-        "code": "688081",
-        "name": "兴图新科",
-        "pct": 13.0849,
-        "turnover": 11.8184,
-        "instBuy": 0,
-        "instSell": 1840.63,
-        "net": -1840.63,
-        "ratio": -5.98,
-        "window": "当日",
-        "reason": "有价格涨跌幅限制的日价格振幅达到30%的前五只证券"
-      },
-      {
-        "code": "002086",
-        "name": "东方海洋",
-        "pct": 8.1466,
-        "turnover": 55.2705,
-        "instBuy": 8340.88,
-        "instSell": 10160.82,
-        "net": -1819.93,
-        "ratio": -0.26,
+        "code": "603040",
+        "name": "新坐标",
+        "pct": 9.995,
+        "turnover": 5.8911,
+        "instBuy": 7992,
+        "instSell": 1412.94,
+        "net": 6579.06,
+        "ratio": 9.62,
         "window": "3日",
-        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+        "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券"
       },
       {
-        "code": "301311",
-        "name": "昆船智能",
-        "pct": 20.0238,
-        "turnover": 9.2481,
-        "instBuy": 0,
-        "instSell": 1777.36,
-        "net": -1777.36,
-        "ratio": -4.09,
+        "code": "002268",
+        "name": "电科网安",
+        "pct": 10,
+        "turnover": 19.2554,
+        "instBuy": 14275.14,
+        "instSell": 8854.6,
+        "net": 5420.54,
+        "ratio": 1.73,
         "window": "当日",
-        "reason": "日涨幅达到15%的前5只证券"
+        "reason": "日涨幅偏离值达到7%的前5只证券"
       },
       {
-        "code": "603366",
-        "name": "日出东方",
-        "pct": -10,
-        "turnover": 11.0491,
-        "instBuy": 0,
-        "instSell": 1695.84,
-        "net": -1695.84,
-        "ratio": -2.19,
-        "window": "当日",
-        "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券"
-      },
-      {
-        "code": "688371",
-        "name": "菲沃泰",
-        "pct": -16.7811,
-        "turnover": 5.4432,
-        "instBuy": 0,
-        "instSell": 1376.15,
-        "net": -1376.15,
-        "ratio": -3.65,
-        "window": "当日",
-        "reason": "有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只证券"
-      },
-      {
-        "code": "301061",
-        "name": "匠心家居",
-        "pct": 19.0586,
-        "turnover": 4.4262,
-        "instBuy": 5147.61,
-        "instSell": 6452.32,
-        "net": -1304.71,
-        "ratio": -3.12,
-        "window": "当日",
-        "reason": "日涨幅达到15%的前5只证券"
-      },
-      {
-        "code": "300946",
-        "name": "恒而达",
-        "pct": 20.0062,
-        "turnover": 9.1074,
-        "instBuy": 684.58,
-        "instSell": 1848.26,
-        "net": -1163.69,
-        "ratio": -4.64,
-        "window": "当日",
-        "reason": "日涨幅达到15%的前5只证券"
-      },
-      {
-        "code": "688828",
-        "name": "国仪公司",
-        "pct": -16.223,
-        "turnover": 22.186,
-        "instBuy": 0,
-        "instSell": 1069.09,
-        "net": -1069.09,
-        "ratio": -2.76,
-        "window": "当日",
-        "reason": "有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只证券"
-      },
-      {
-        "code": "301311",
-        "name": "昆船智能",
-        "pct": 20.0238,
-        "turnover": 9.2481,
-        "instBuy": 3264.57,
-        "instSell": 3965.6,
-        "net": -701.03,
-        "ratio": -0.53,
+        "code": "300741",
+        "name": "华宝股份",
+        "pct": 12.3785,
+        "turnover": 7.8044,
+        "instBuy": 8571.69,
+        "instSell": 4418.33,
+        "net": 4153.36,
+        "ratio": 3.07,
         "window": "3日",
         "reason": "连续三个交易日内，涨幅偏离值累计达到30%的证券"
       },
       {
-        "code": "300530",
-        "name": "领湃科技",
-        "pct": -15.5241,
-        "turnover": 8.585,
-        "instBuy": 603.36,
-        "instSell": 1140.95,
-        "net": -537.59,
-        "ratio": -1.83,
+        "code": "000536",
+        "name": "华映科技",
+        "pct": 2.746,
+        "turnover": 21.4716,
+        "instBuy": 4142.92,
+        "instSell": 0,
+        "net": 4142.92,
+        "ratio": 1.68,
         "window": "当日",
-        "reason": "日跌幅达到15%的前5只证券"
+        "reason": "日振幅值达到15%的前5只证券"
       },
       {
-        "code": "300050",
-        "name": "世纪鼎利",
-        "pct": 19.9588,
-        "turnover": 10.0641,
-        "instBuy": 1176.99,
-        "instSell": 1527.42,
-        "net": -350.44,
-        "ratio": -1.15,
+        "code": "002578",
+        "name": "闽发铝业",
+        "pct": 6.6079,
+        "turnover": 25.1343,
+        "instBuy": 32949.52,
+        "instSell": 29150.93,
+        "net": 3798.59,
+        "ratio": 1.6,
+        "window": "3日",
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "300324",
+        "name": "旋极信息",
+        "pct": 9.0177,
+        "turnover": 30.689,
+        "instBuy": 8631.81,
+        "instSell": 5071.52,
+        "net": 3560.3,
+        "ratio": 1.02,
+        "window": "当日",
+        "reason": "日换手率达到30%的前5只证券"
+      },
+      {
+        "code": "688787",
+        "name": "海天瑞声",
+        "pct": 20.0043,
+        "turnover": 10.5718,
+        "instBuy": 3226.51,
+        "instSell": 0,
+        "net": 3226.51,
+        "ratio": 4.94,
+        "window": "当日",
+        "reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券"
+      },
+      {
+        "code": "003029",
+        "name": "吉大正元",
+        "pct": 6.0758,
+        "turnover": 28.2808,
+        "instBuy": 6247.93,
+        "instSell": 3365.92,
+        "net": 2882.01,
+        "ratio": 2.71,
+        "window": "当日",
+        "reason": "日振幅值达到15%的前5只证券"
+      },
+      {
+        "code": "301661",
+        "name": "猎奇智能",
+        "pct": 372.6751,
+        "turnover": 82.4249,
+        "instBuy": 4181.09,
+        "instSell": 1305.21,
+        "net": 2875.87,
+        "ratio": 0.81,
+        "window": "当日",
+        "reason": "无价格涨跌幅限制的证券"
+      },
+      {
+        "code": "002286",
+        "name": "保龄宝",
+        "pct": 8.1545,
+        "turnover": 10.1196,
+        "instBuy": 16101.34,
+        "instSell": 13716.61,
+        "net": 2384.74,
+        "ratio": 2.42,
+        "window": "3日",
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "688827",
+        "name": "钶锐锶",
+        "pct": 1.4658,
+        "turnover": 32.636,
+        "instBuy": 1811.37,
+        "instSell": 0,
+        "net": 1811.37,
+        "ratio": 4.39,
+        "window": "当日",
+        "reason": "有价格涨跌幅限制的日换手率达到30%的前五只证券"
+      },
+      {
+        "code": "688449",
+        "name": "联芸科技",
+        "pct": 20,
+        "turnover": 6.6903,
+        "instBuy": 1508.68,
+        "instSell": 0,
+        "net": 1508.68,
+        "ratio": 1.96,
+        "window": "当日",
+        "reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券"
+      },
+      {
+        "code": "002872",
+        "name": "天圣制药",
+        "pct": 7.0588,
+        "turnover": 35.0812,
+        "instBuy": 790.01,
+        "instSell": 0,
+        "net": 790.01,
+        "ratio": 1.43,
+        "window": "当日",
+        "reason": "日换手率达到20%的前5只证券"
+      },
+      {
+        "code": "600198",
+        "name": "大唐电信",
+        "pct": -9.952,
+        "turnover": 2.4446,
+        "instBuy": 532.13,
+        "instSell": 0,
+        "net": 532.13,
+        "ratio": 2.21,
+        "window": "当日",
+        "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券"
+      },
+      {
+        "code": "920196",
+        "name": "南方乳业",
+        "pct": 5.1235,
+        "turnover": 39.3268,
+        "instBuy": 714.49,
+        "instSell": 305.68,
+        "net": 408.81,
+        "ratio": 2.5,
+        "window": "当日",
+        "reason": "当日换手率达到20%的前5只股票"
+      },
+      {
+        "code": "002036",
+        "name": "联创电子",
+        "pct": -10.0182,
+        "turnover": 2.2591,
+        "instBuy": 333.93,
+        "instSell": 0,
+        "net": 333.93,
+        "ratio": 1.61,
+        "window": "3日",
+        "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "300809",
+        "name": "华辰装备",
+        "pct": 20.0112,
+        "turnover": 10.2689,
+        "instBuy": 2314.77,
+        "instSell": 2026.3,
+        "net": 288.47,
+        "ratio": 0.93,
+        "window": "当日",
+        "reason": "日涨幅达到15%的前5只证券"
+      },
+      {
+        "code": "002036",
+        "name": "联创电子",
+        "pct": -10.0182,
+        "turnover": 2.2591,
+        "instBuy": 199.97,
+        "instSell": 0,
+        "net": 199.97,
+        "ratio": 1.7,
+        "window": "当日",
+        "reason": "日跌幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "002959",
+        "name": "小熊电器",
+        "pct": 5.1308,
+        "turnover": 9.7032,
+        "instBuy": 9210.64,
+        "instSell": 9190.92,
+        "net": 19.73,
+        "ratio": 0.01,
+        "window": "3日",
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      }
+    ],
+    "sell": [
+      {
+        "code": "002261",
+        "name": "拓维信息",
+        "pct": 7.7576,
+        "turnover": 29.5539,
+        "instBuy": 14978.9,
+        "instSell": 35090.42,
+        "net": -20111.52,
+        "ratio": -1.76,
+        "window": "当日",
+        "reason": "日振幅值达到15%的前5只证券"
+      },
+      {
+        "code": "002164",
+        "name": "宁波东力",
+        "pct": 10,
+        "turnover": 17.6557,
+        "instBuy": 20380.42,
+        "instSell": 35204.85,
+        "net": -14824.43,
+        "ratio": -7.31,
+        "window": "当日",
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "301313",
+        "name": "凡拓数创",
+        "pct": 5.9813,
+        "turnover": 35.0111,
+        "instBuy": 0,
+        "instSell": 14563.02,
+        "net": -14563.02,
+        "ratio": -6.36,
+        "window": "当日",
+        "reason": "日换手率达到30%的前5只证券"
+      },
+      {
+        "code": "603112",
+        "name": "华翔股份",
+        "pct": 9.9771,
+        "turnover": 7.3384,
+        "instBuy": 0,
+        "instSell": 13520.68,
+        "net": -13520.68,
+        "ratio": -10.28,
+        "window": "3日",
+        "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "pct": 9.9526,
+        "turnover": 7.8923,
+        "instBuy": 0,
+        "instSell": 5397.95,
+        "net": -5397.95,
+        "ratio": -2.58,
+        "window": "当日",
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "002086",
+        "name": "东方海洋",
+        "pct": 9.9812,
+        "turnover": 32.9319,
+        "instBuy": 2991.95,
+        "instSell": 8100.25,
+        "net": -5108.3,
+        "ratio": -1.71,
+        "window": "当日",
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "601579",
+        "name": "会稽山",
+        "pct": 9.9909,
+        "turnover": 10.6273,
+        "instBuy": 0,
+        "instSell": 4484.61,
+        "net": -4484.61,
+        "ratio": -2.77,
+        "window": "3日",
+        "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "pct": 4.3159,
+        "turnover": 41.7724,
+        "instBuy": 6622.01,
+        "instSell": 10960.01,
+        "net": -4338,
+        "ratio": -1.84,
+        "window": "当日",
+        "reason": "日换手率达到20%的前5只证券"
+      },
+      {
+        "code": "002065",
+        "name": "东华软件",
+        "pct": -10.0125,
+        "turnover": 6.7445,
+        "instBuy": 0,
+        "instSell": 3855.07,
+        "net": -3855.07,
+        "ratio": -2.69,
+        "window": "当日",
+        "reason": "日跌幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "002708",
+        "name": "光洋股份",
+        "pct": 9.9926,
+        "turnover": 12.2339,
+        "instBuy": 16164.37,
+        "instSell": 19926.06,
+        "net": -3761.69,
+        "ratio": -2.04,
+        "window": "当日",
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "001255",
+        "name": "博菲电气",
+        "pct": -0.5702,
+        "turnover": 17.8762,
+        "instBuy": 524.59,
+        "instSell": 3708.36,
+        "net": -3183.76,
+        "ratio": -8.22,
+        "window": "当日",
+        "reason": "日振幅值达到15%的前5只证券"
+      },
+      {
+        "code": "300695",
+        "name": "兆丰股份",
+        "pct": 20,
+        "turnover": 6.1932,
+        "instBuy": 2010.07,
+        "instSell": 4761.1,
+        "net": -2751.03,
+        "ratio": -6.71,
+        "window": "当日",
+        "reason": "日涨幅达到15%的前5只证券"
+      },
+      {
+        "code": "605117",
+        "name": "德业股份",
+        "pct": -9.8146,
+        "turnover": 2.2689,
+        "instBuy": 24876.14,
+        "instSell": 27211.79,
+        "net": -2335.66,
+        "ratio": -1.16,
+        "window": "当日",
+        "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券"
+      },
+      {
+        "code": "300991",
+        "name": "创益通",
+        "pct": 20.0095,
+        "turnover": 8.4096,
+        "instBuy": 0,
+        "instSell": 2217.81,
+        "net": -2217.81,
+        "ratio": -10.63,
+        "window": "当日",
+        "reason": "日涨幅达到15%的前5只证券"
+      },
+      {
+        "code": "688286",
+        "name": "敏芯股份",
+        "pct": 18.3903,
+        "turnover": 18.5102,
+        "instBuy": 0,
+        "instSell": 2152.02,
+        "net": -2152.02,
+        "ratio": -2.65,
+        "window": "当日",
+        "reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券"
+      },
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "pct": -8.5502,
+        "turnover": 33.9286,
+        "instBuy": 4734.68,
+        "instSell": 6680.08,
+        "net": -1945.39,
+        "ratio": -0.7,
+        "window": "当日",
+        "reason": "日换手率达到20%的前5只证券"
+      },
+      {
+        "code": "002774",
+        "name": "快意电梯",
+        "pct": -9.4867,
+        "turnover": 7.247,
+        "instBuy": 1173.02,
+        "instSell": 2647.52,
+        "net": -1474.51,
+        "ratio": -5.18,
+        "window": "当日",
+        "reason": "日跌幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "300696",
+        "name": "爱乐达",
+        "pct": 20,
+        "turnover": 6.215,
+        "instBuy": 585.92,
+        "instSell": 1540.87,
+        "net": -954.95,
+        "ratio": -3.73,
+        "window": "当日",
+        "reason": "日涨幅达到15%的前5只证券"
+      },
+      {
+        "code": "301062",
+        "name": "上海艾录",
+        "pct": 19.9659,
+        "turnover": 8.4444,
+        "instBuy": 724.6,
+        "instSell": 1311.05,
+        "net": -586.45,
+        "ratio": -2.46,
         "window": "当日",
         "reason": "日涨幅达到15%的前5只证券"
       },
       {
         "code": "920092",
         "name": "汉鑫科技",
-        "pct": -3.6016,
-        "turnover": 22.3562,
-        "instBuy": 1449.07,
-        "instSell": 1696.9,
-        "net": -247.84,
-        "ratio": -0.8,
-        "window": "当日",
-        "reason": "当日换手率达到20%的前5只股票"
-      },
-      {
-        "code": "920309",
-        "name": "菊乐股份",
-        "pct": 5.7353,
-        "turnover": 26.8757,
-        "instBuy": 0,
-        "instSell": 155.08,
-        "net": -155.08,
-        "ratio": -1.66,
+        "pct": 1.3607,
+        "turnover": 23.0979,
+        "instBuy": 1496.17,
+        "instSell": 1819.26,
+        "net": -323.09,
+        "ratio": -1.01,
         "window": "当日",
         "reason": "当日换手率达到20%的前5只股票"
       }
@@ -888,9 +810,9 @@
       {
         "code": "510300",
         "name": "沪深300ETF",
-        "close": 4.063,
-        "pct": -0.42,
-        "amount": 97.16,
+        "close": 4.088,
+        "pct": 0.62,
+        "amount": 35.04,
         "shareLatest": 238.09,
         "shareDate": "20260824",
         "shareWow": null,
@@ -899,9 +821,9 @@
       {
         "code": "510500",
         "name": "中证500ETF",
-        "close": 6.383,
-        "pct": -0.96,
-        "amount": 40.96,
+        "close": 6.559,
+        "pct": 2.76,
+        "amount": 32.52,
         "shareLatest": null,
         "shareDate": "待披露",
         "shareWow": null,
@@ -910,9 +832,9 @@
       {
         "code": "512100",
         "name": "中证1000ETF",
-        "close": 2.43,
-        "pct": -1.46,
-        "amount": 47.76,
+        "close": 2.515,
+        "pct": 3.5,
+        "amount": 54.47,
         "shareLatest": 64.37,
         "shareDate": "20260824",
         "shareWow": null,
@@ -921,9 +843,9 @@
       {
         "code": "588000",
         "name": "科创50ETF",
-        "close": 1.401,
-        "pct": -2.84,
-        "amount": 105.58,
+        "close": 1.448,
+        "pct": 3.35,
+        "amount": 104.91,
         "shareLatest": null,
         "shareDate": "待披露",
         "shareWow": null,
@@ -932,9 +854,9 @@
       {
         "code": "159915",
         "name": "创业板ETF",
-        "close": 2.32,
-        "pct": -2.11,
-        "amount": 154.96,
+        "close": 2.35,
+        "pct": 1.29,
+        "amount": 100.45,
         "shareLatest": 183.16,
         "shareDate": "20260824",
         "shareWow": null,
@@ -1273,118 +1195,118 @@
         ]
       }
     },
-    "asOf": "成交额 2026-12-07；份额按各行最近可得日期",
+    "asOf": "成交额 2026-12-08；份额按各行最近可得日期",
     "source": "东方财富盘后ETF行情；份额无稳定公开T+1接口时保留最近可得值并标注日期"
   },
   "etfWeekly": {
     "status": "complete",
-    "asOf": "2026-12-07 18:34",
-    "dataDate": "2026-12-04",
+    "asOf": "2026-12-08 19:05",
+    "dataDate": "2026-12-07",
     "source": "Wind / 万得金融数据",
     "sourceUrl": "https://day-etf-dashboard.pages.dev/",
     "scope": "ETF 场内流通份额周度变化估算净申赎；受 Wind 字段覆盖限制，部分 ETF 以周度数据呈现；单位万份；6只合计为最新一期字段加总，不与成交额或主力资金混算",
-    "netFlow": 228520,
-    "inflowTotal": 326020,
-    "outflowTotal": -97500,
-    "inflowCount": 4,
-    "outflowCount": 2,
+    "netFlow": 186100,
+    "inflowTotal": 245850,
+    "outflowTotal": -59750,
+    "inflowCount": 3,
+    "outflowCount": 3,
     "maxInflow": {
       "code": "510300.SH",
       "name": "沪深300ETF华泰柏瑞",
       "bucket": "沪深300",
-      "price": 4.063,
-      "pct": -0.42,
+      "price": 4.088,
+      "pct": 0.62,
       "fundSize": 1068.79,
-      "latestFlow": 220320,
-      "dataDate": "2026-12-04",
-      "yearInflow": 17750970,
-      "yearOutflow": -12959100
+      "latestFlow": 173700,
+      "dataDate": "2026-12-07",
+      "yearInflow": 18375930,
+      "yearOutflow": -13410360
     },
     "maxOutflow": {
-      "code": "588000.SH",
-      "name": "科创50ETF华夏",
-      "bucket": "科创50",
-      "price": 1.401,
-      "pct": -2.84,
-      "fundSize": 941.29,
-      "latestFlow": -58200,
-      "dataDate": "2026-12-04",
-      "yearInflow": 28813500,
-      "yearOutflow": -20779650
+      "code": "563360.SH",
+      "name": "A500ETF华泰柏瑞",
+      "bucket": "中证A500",
+      "price": 1.096,
+      "pct": 1.2,
+      "fundSize": 364.19,
+      "latestFlow": -34800,
+      "dataDate": "2026-12-07",
+      "yearInflow": 8566200,
+      "yearOutflow": -5012700
     },
-    "yearNet": 25599670,
+    "yearNet": 25785770,
     "rows": [
       {
         "code": "510300.SH",
         "name": "沪深300ETF华泰柏瑞",
         "bucket": "沪深300",
-        "price": 4.063,
-        "pct": -0.42,
+        "price": 4.088,
+        "pct": 0.62,
         "fundSize": 1068.79,
-        "latestFlow": 220320,
-        "dataDate": "2026-12-04",
-        "yearInflow": 17750970,
-        "yearOutflow": -12959100
+        "latestFlow": 173700,
+        "dataDate": "2026-12-07",
+        "yearInflow": 18375930,
+        "yearOutflow": -13410360
       },
       {
         "code": "588000.SH",
         "name": "科创50ETF华夏",
         "bucket": "科创50",
-        "price": 1.401,
-        "pct": -2.84,
+        "price": 1.448,
+        "pct": 3.35,
         "fundSize": 941.29,
-        "latestFlow": -58200,
-        "dataDate": "2026-12-04",
+        "latestFlow": -21000,
+        "dataDate": "2026-12-07",
         "yearInflow": 28813500,
-        "yearOutflow": -20779650
+        "yearOutflow": -20800650
       },
       {
         "code": "563360.SH",
         "name": "A500ETF华泰柏瑞",
         "bucket": "中证A500",
-        "price": 1.083,
-        "pct": -0.64,
+        "price": 1.096,
+        "pct": 1.2,
         "fundSize": 364.19,
-        "latestFlow": -39300,
-        "dataDate": "2026-12-04",
+        "latestFlow": -34800,
+        "dataDate": "2026-12-07",
         "yearInflow": 8566200,
-        "yearOutflow": -4977900
+        "yearOutflow": -5012700
       },
       {
         "code": "510880.SH",
         "name": "红利ETF华泰柏瑞",
         "bucket": "红利指数",
-        "price": 3.409,
-        "pct": 1.07,
+        "price": 3.43,
+        "pct": 0.62,
         "fundSize": 188.56,
-        "latestFlow": 2650,
-        "dataDate": "2026-12-04",
-        "yearInflow": 1517450,
-        "yearOutflow": -1549450
+        "latestFlow": -3950,
+        "dataDate": "2026-12-07",
+        "yearInflow": 1518300,
+        "yearOutflow": -1554250
       },
       {
         "code": "588200.SH",
         "name": "科创芯片ETF嘉实",
         "bucket": "科创芯片",
-        "price": 0.9,
-        "pct": -2.7,
+        "price": 0.931,
+        "pct": 3.44,
         "fundSize": 475.8,
-        "latestFlow": 10350,
-        "dataDate": "2026-12-04",
-        "yearInflow": 16651799.99,
-        "yearOutflow": -12277349.99
+        "latestFlow": 31950,
+        "dataDate": "2026-12-07",
+        "yearInflow": 16689149.99,
+        "yearOutflow": -12282749.99
       },
       {
         "code": "159516.SZ",
-        "name": "半导体设备ETF国泰",
+        "name": "国泰中证半导体设备主题ETF",
         "bucket": "半导体设备",
-        "price": 0.56,
-        "pct": -2.27,
-        "fundSize": 394.67,
-        "latestFlow": 92700,
-        "dataDate": "2026-12-04",
-        "yearInflow": 13819600,
-        "yearOutflow": -8976400
+        "price": 0,
+        "pct": 0,
+        "fundSize": null,
+        "latestFlow": 40200,
+        "dataDate": "2026-12-07",
+        "yearInflow": 13855600,
+        "yearOutflow": -8972200
       }
     ],
     "verification": {
@@ -1652,18 +1574,17 @@
       }
     },
     "asOf": "OMO/10Y as-of 2026-08-27；DR007最近可得2026-08-26",
-    "source": "人民银行公告经上海证券报转引：1030亿7天期＋5035亿隔夜逆回购、无到期、净投放6065亿；10Y第三方收盘1.688%，午盘活跃券1.6920%；DR007当日终值待核；2026-08-28自动任务未取得稳定公开增量，保留上述日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期"
+    "source": "人民银行公告经上海证券报转引：1030亿7天期＋5035亿隔夜逆回购、无到期、净投放6065亿；10Y第三方收盘1.688%，午盘活跃券1.6920%；DR007当日终值待核；2026-08-28自动任务未取得稳定公开增量，保留上述日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期；本次自动任务未取得稳定公开增量，保留原日期"
   },
   "gaps": [
-    "两融为T+1披露，当前显示2026-12-04数据",
+    "两融为T+1披露，当前显示2026-12-07数据",
     "历史新高/新低需全市场K线计算，云端快速版当前待补",
-    "ETF份额资金温度最近数据点为2026-12-04，页面更新时间2026-12-07 18:34",
+    "ETF份额资金温度最近数据点为2026-12-07，页面更新时间2026-12-08 19:05",
     "宏观流动性显示OMO/10Y as-of 2026-08-27；DR007最近可得2026-08-26数据，未冒充当日"
   ],
   "trends": {
     "turnover": {
       "dates": [
-        "2026-10-23",
         "2026-10-26",
         "2026-10-27",
         "2026-10-28",
@@ -1692,10 +1613,10 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "total": [
-        19562.84,
         16087.93,
         14609.58,
         16284.87,
@@ -1724,12 +1645,12 @@
         18182.75,
         16282.7,
         12976.13,
-        15743.2
+        15743.2,
+        15577.41
       ]
     },
     "breadth": {
       "dates": [
-        "2026-10-23",
         "2026-10-26",
         "2026-10-27",
         "2026-10-28",
@@ -1758,10 +1679,10 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "up_limit": [
-        82,
         55,
         41,
         72,
@@ -1790,10 +1711,10 @@
         85,
         88,
         27,
-        51
+        51,
+        108
       ],
       "down_limit": [
-        6,
         26,
         22,
         5,
@@ -1822,10 +1743,10 @@
         0,
         15,
         8,
-        42
+        42,
+        4
       ],
       "broken": [
-        12,
         23,
         28,
         69,
@@ -1854,7 +1775,8 @@
         29,
         27,
         30,
-        23
+        23,
+        25
       ],
       "new_high": [
         null,
@@ -1923,7 +1845,6 @@
     },
     "margin": {
       "dates": [
-        "2026-10-22",
         "2026-10-23",
         "2026-10-26",
         "2026-10-27",
@@ -1952,10 +1873,10 @@
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07"
       ],
       "rzye": [
-        24269.14,
         24026.63,
         23970.69,
         23809.87,
@@ -1984,10 +1905,10 @@
         21870.3,
         22022.77,
         22074.87,
-        21927.16
+        21927.16,
+        21880.22
       ],
       "rqye": [
-        287.77,
         290.96,
         291.1,
         287.67,
@@ -2016,12 +1937,12 @@
         301.49,
         305.88,
         306.14,
-        303.13
+        303.13,
+        302.21
       ]
     },
     "lhb": {
       "dates": [
-        "2026-10-23",
         "2026-10-26",
         "2026-10-27",
         "2026-10-28",
@@ -2050,10 +1971,10 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "v": [
-        -2.23,
         1.12,
         0.65,
         -1.55,
@@ -2082,7 +2003,8 @@
         null,
         -0.03,
         null,
-        -4.52
+        -4.52,
+        -5.1
       ]
     }
   },
@@ -2103,14 +2025,14 @@
     "最近可得的人民银行/资金利率/债券收益率核验数据（宏观模块按真实日期保留）"
   ],
   "outlook": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "next_trade_date": null,
     "mode": "规则化情景观察，不是收益预测",
     "signals": [
       {
         "tag": "量能",
         "title": "成交能否支持指数延续？",
-        "watch": "沪深成交15743亿元，观察次日量价是否同向。",
+        "watch": "沪深成交15577亿元，观察次日量价是否同向。",
         "scenarios": [
           {
             "label": "放量共振",
@@ -2154,7 +2076,7 @@
       {
         "tag": "资金",
         "title": "主力方向能否持续？",
-        "watch": "当前行业净流入居前：食品饮料。",
+        "watch": "当前行业净流入居前：电子。",
         "scenarios": [
           {
             "label": "方向延续",
@@ -2176,7 +2098,7 @@
       {
         "tag": "流动性",
         "title": "杠杆与短端资金是否平稳？",
-        "watch": "两融显示2026-12-04，宏观利率按各自披露日。",
+        "watch": "两融显示2026-12-07，宏观利率按各自披露日。",
         "scenarios": [
           {
             "label": "边际改善",
@@ -2198,9 +2120,9 @@
     ]
   },
   "narrative": {
-    "title": "2026-12-07 A股资金面复盘",
+    "title": "2026-12-08 A股资金面复盘",
     "subtitle": "云端盘后自动更新 · 八模块完整看板",
-    "conclusion": "沪指-0.50%，沪深成交15743.20亿元；食品饮料行业主力净流入居前。龙虎榜、两融与宏观数据按各自真实披露日展示。",
+    "conclusion": "沪指+1.08%，沪深成交15577.41亿元；电子行业主力净流入居前。龙虎榜、两融与宏观数据按各自真实披露日展示。",
     "notes": {
       "s1": "指数收盘与成交额采用盘后延迟行情，并用腾讯行情作独立复核。",
       "s2": "涨跌停与炸板采用公开涨停池口径；云端连板为盘后池初筛，完整日报需严格K线逐只复核。",
@@ -2216,37 +2138,37 @@
   "summary": [
     {
       "label": "上证指数",
-      "value": 3600.62,
-      "sub": -0.5,
+      "value": 3639.59,
+      "sub": 1.08,
       "tone": "market"
     },
     {
       "label": "沪深成交",
-      "value": 15743.2,
+      "value": 15577.41,
       "sub": "亿元",
       "tone": "flat"
     },
     {
       "label": "涨停 / 跌停",
-      "value": "51 / 42",
-      "sub": "炸板23家",
+      "value": "108 / 4",
+      "sub": "炸板25家",
       "tone": "flat"
     },
     {
       "label": "最高板",
       "value": "4连板",
-      "sub": "10只连板初筛",
+      "sub": "13只连板初筛",
       "tone": "flat"
     },
     {
       "label": "两融余额",
-      "value": 22230.29,
-      "sub": "2026-12-04",
+      "value": 22182.44,
+      "sub": "2026-12-07",
       "tone": "flat"
     },
     {
       "label": "龙虎榜机构",
-      "value": -4.52,
+      "value": -5.1,
       "sub": "亿元·当日窗口",
       "tone": "market"
     }
